@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.sachinkumarin68_cyber.twa",
+      "sha256_cert_fingerprints": [
+        "45:B2:B9:F3:84:E1:AB:24:95:6F:EA:D0:17:07:76:68:BB:75:E8:19:E3:1B:C2:53:DC:FE:77:3E:D9:93:CB:FC"
+      ]
+    }
+  }
+]
